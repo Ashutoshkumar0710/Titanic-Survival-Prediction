@@ -66,7 +66,7 @@ It demonstrates understanding of:
 ---
 
 ## 👨‍💻 Author
-*Name:* Ashutosh Kumar  
+*Name:* Saurabh raj 
 *University:* CSVTU  
 *Course:* B.Tech – AIML Engineering  
 *Minor Project 1 (2025)*  
